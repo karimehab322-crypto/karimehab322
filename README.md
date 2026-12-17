@@ -9,7 +9,7 @@ I have a background in History and a growing professional experience in administ
 
 ### 💼 About Me
 
-- 🎓 Graduate of Cairo University – Faculty of Arts, History Department.
+- 🎓 Graduate of Cairo University – Faculty of Arts 
 - 📊 Completed Data Analysis training and practical projects.
 - 💻 Experienced in building Excel and Power BI dashboards.
 - 🚀 Interested in solving business problems through data.
