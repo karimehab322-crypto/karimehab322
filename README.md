@@ -1,4 +1,8 @@
+<p align="center">
+  <img src="Karim%20Ehab%20Data%20Analytics%20Banner.png" alt="Banner" width="100%">
+</p>
 
+# Hi there 👋, I'm Karim Ehab
 # Hi there 👋, I'm Karim Ehab
 
 ### 📊 Aspiring Data Analyst | Business Intelligence
