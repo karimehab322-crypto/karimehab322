@@ -1,7 +1,4 @@
-<p align="center">
-  <img src="assets/profile-banner.png"
-       width="100%" />
-</p>
+
 # Hi there 👋, I'm Karim Ehab
 
 ### 📊 Aspiring Data Analyst | Business Intelligence
