@@ -3,7 +3,6 @@
 </p>
 
 # Hi there 👋, I'm Karim Ehab
-# Hi there 👋, I'm Karim Ehab
 
 ### 📊 Aspiring Data Analyst | Business Intelligence
 
