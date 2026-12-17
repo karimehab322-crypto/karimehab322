@@ -1,1 +1,54 @@
-# karimehab322
+
+# Hi there 👋, I'm Karim Ehab
+
+### 📊 Aspiring Data Analyst | Business Intelligence
+
+I'm passionate about transforming raw data into meaningful insights and supporting better business decisions through data analysis and visualization.
+
+I have a background in History and a growing professional experience in administration, customer service, and data analytics.
+
+### 💼 About Me
+
+- 🎓 Graduate of Cairo University – Faculty of Arts, History Department.
+- 📊 Completed Data Analysis training and practical projects.
+- 💻 Experienced in building Excel and Power BI dashboards.
+- 🚀 Interested in solving business problems through data.
+- 🎯 Currently developing my skills in SQL, Python, and Data Engineering.
+
+### 🛠️ Skills & Tools
+
+- **Microsoft Excel:** Advanced Excel, Pivot Tables, Data Cleaning.
+- **Power BI:** Data Modeling, DAX, Interactive Dashboards.
+- **SQL:** Querying, Filtering, Aggregations, Joins (Learning).
+- **Python:** Programming Fundamentals (Learning).
+- **Business Analysis:** KPIs, EDA, Business Insights.
+
+### 🔥 Featured Projects
+
+Check out my Data Analysis portfolio:
+
+📁 [Data Analysis Projects](https://github.com/karimehab322-crypto/data-analysis-projects-)
+
+### 💼 Experience & Training
+
+- Data Analyst Intern – Syemen Careers.
+- Data Analysis Projects using Excel and Power BI.
+- Business Analysis & Automation Training – Digitera.
+
+### 📚 Currently Learning
+
+- Advanced SQL
+- Python for Data Analysis
+- NumPy & Pandas
+- Data Engineering Fundamentals
+
+### 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karimehab322-crypto&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karimehab322-crypto&layout=compact&theme=tokyonight)
+
+### 📫 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/karimehab22/)
+- [GitHub](https://github.com/karimehab322-crypto)
